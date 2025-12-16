@@ -1,4 +1,9 @@
 
+
+<p align="center">
+	<img src="images/landing-screenshot.png" alt="Captura de la landing page de herramientas IA" style="max-width: 100%; border-radius: 8px; box-shadow: 0 2px 8px #0002;">
+</p>
+
 # Landing Page: Herramientas de Inteligencia Artificial (2025)
 
 Landing page en **español** con una selección extensa y actualizada de las herramientas y plataformas de IA más conocidas y útiles hasta diciembre de 2025.
