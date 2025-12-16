@@ -1,0 +1,9 @@
+{
+  "name": "ai-landing-page",
+  "version": "0.1.0",
+  "description": "Landing page en español con las herramientas de IA más conocidas (2025).",
+  "scripts": {
+    "start": "npx live-server --open=./ --port=5500"
+  },
+  "license": "MIT"
+}
